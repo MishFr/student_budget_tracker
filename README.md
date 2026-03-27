@@ -1,3 +1,8 @@
+# student_budget_tracker
+>>>>>>> 68eee21157755b94a50770717530ce725d47963d
+=======
+# Student Budget Tracker
+
 # Student Expense Tracker Backend
 
 ## Setup
@@ -37,3 +42,6 @@
 
 Data persisted in db.sqlite3.
 
+=======
+# student_budget_tracker
+>>>>>>> 68eee21157755b94a50770717530ce725d47963d
